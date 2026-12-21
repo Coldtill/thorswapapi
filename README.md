@@ -1,6 +1,10 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<p align="center">
+  <a href="https://thorchain.org"><img src="assets/thorchain.svg" width="88" height="88" alt="THORChain"></a>
+</p>
 
-# ThorSwap API
+<h1 align="center">THORSwap API</h1>
+
+<p align="center"><b>Built on <a href="https://thorchain.org">THORChain</a>.</b> Native cross-chain swaps, no wrapped assets, no custody.</p>
 
 An open-source, self-hosted alternative to NEAR Intents'
 [1Click](https://docs.near-intents.org/near-intents/integration/distribution-channels/1click-api)
@@ -34,7 +38,7 @@ registrations.
 
 ## How it compares with 1Click
 
-| | 1Click (NEAR Intents) | ThorSwap API |
+| | 1Click (NEAR Intents) | THORSwap API |
 | --- | --- | --- |
 | Who runs it | Hosted service, partner API keys | You do: one container |
 | Settlement | NEAR Intents solvers | THORChain liquidity pools, native assets |
@@ -58,7 +62,7 @@ five-digit reference, and a plain transfer whose **amount ends in those five dig
 to it.
 
 ```
-client                    ThorSwap API                      THORChain
+client                    THORSwap API                      THORChain
   |  POST /v0/quote            |                                |
   |--------------------------->|  price the swap                |
   |                            |------------------------------->|
@@ -320,6 +324,13 @@ Not verified:
   recipient receives. If that reading is wrong, swaps refund slightly earlier than the stated
   slippage rather than later.
 
-## License
+## License and attribution
 
-[MIT](LICENSE)
+Code: [MIT](LICENSE).
+
+THORSwap API is powered by [THORChain](https://thorchain.org): every quote, swap and refund is
+executed by the THORChain network through THORNode and Midgard. The THORChain name and logo
+belong to their owners; the logo is taken from
+[thorchain/Resources](https://github.com/thorchain/Resources) and is used here to show what the
+project is built on. This is an independent project and is not operated or endorsed by the
+THORChain or THORSwap teams.
