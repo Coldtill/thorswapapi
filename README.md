@@ -6,6 +6,49 @@
 
 <p align="center"><b>Built on <a href="https://thorchain.org">THORChain</a>.</b> Native cross-chain swaps, no wrapped assets, no custody.</p>
 
+<p align="center">
+  <a href="https://github.com/thorchain">THORChain on GitHub</a> ·
+  <a href="https://gitlab.com/thorchain/thornode">THORNode source</a> ·
+  <a href="https://dev.thorchain.org">THORChain developer docs</a>
+</p>
+
+> [!CAUTION]
+> **Experimental software that moves real money. Use it at your own risk.**
+> It has not been audited, and **no real funded swap has been run through it yet**: it is tested
+> against a simulated THORChain and against mainnet for reads, quotes and transaction simulation
+> only. A bug here, or a mistake in how you run it, can lose funds permanently. It comes with no
+> warranty of any kind (see [LICENSE](LICENSE)).
+
+> [!WARNING]
+> **Customers must send the exact amount, to the exact address, in time.**
+> - The swap is identified only by the last digits of the amount. A different amount is not
+>   matched to the swap: THORChain sends it back to the **sending address** (not `refundTo`),
+>   minus a network fee. Paying from an exchange account can make that refund hard to recover.
+> - An amount that happens to end in someone else's live reference is swapped under **their**
+>   instructions and is not refunded.
+> - A payment more than about six hours after the quote is refunded the same way. Never reuse a
+>   deposit address or amount from an old quote: vault addresses rotate.
+> - Always charge `quote.amountIn`, never the amount you requested.
+
+> [!WARNING]
+> **Not a full replacement for 1Click.** Deposit addresses are shared between quotes, only a
+> chain's native coin can be deposited (no USDT/USDC deposits), and Bitcoin amounts are adjusted
+> by up to ±0.0005 BTC, which rules out small BTC payments. Read
+> [What differs from 1Click](#what-differs-from-1click) before integrating.
+
+> [!WARNING]
+> **You are the operator.** The service holds a hot-wallet key and spends RUNE on every quote.
+> There is no built-in rate limit or spending cap, and with `API_KEYS` unset the API is open to
+> anyone who can reach it. Keep only a small RUNE balance in the wallet, set `API_KEYS`, and do
+> not expose the port directly to the internet. THORChain can halt chains or trading at any
+> time; swaps in flight are then delayed or refunded.
+
+> [!NOTE]
+> Independent project. Not operated, audited or endorsed by the THORChain or THORSwap teams, or
+> by NEAR. Swaps are executed by the [THORChain](https://github.com/thorchain) network; this
+> repository is only an API in front of it. Operating a swap service may be regulated where you
+> are; that is yours to check.
+
 An open-source, self-hosted alternative to NEAR Intents'
 [1Click](https://docs.near-intents.org/near-intents/integration/distribution-channels/1click-api)
 swap API, built on [THORChain](https://thorchain.org).
@@ -30,11 +73,6 @@ One Go binary, one SQLite file, one Docker container. No Redis, no queue, no oth
 It is **non-custodial**: customer funds go straight from the customer's wallet to THORChain's
 vault and from the vault to the recipient. The service's own wallet only pays for swap
 registrations.
-
-> **Status: proof of concept.** Everything is tested against a simulated THORChain and against
-> live mainnet for reads, quotes and transaction simulation. No real funded swap has been run
-> through it yet. Read [What is and isn't verified](#what-is-and-isnt-verified) before using it
-> with money.
 
 ## How it compares with 1Click
 
@@ -328,7 +366,8 @@ Not verified:
 
 Code: [MIT](LICENSE).
 
-THORSwap API is powered by [THORChain](https://thorchain.org): every quote, swap and refund is
+THORSwap API is powered by [THORChain](https://thorchain.org)
+([GitHub](https://github.com/thorchain), [source](https://gitlab.com/thorchain/thornode)): every quote, swap and refund is
 executed by the THORChain network through THORNode and Midgard. The THORChain name and logo
 belong to their owners; the logo is taken from
 [thorchain/Resources](https://github.com/thorchain/Resources) and is used here to show what the
