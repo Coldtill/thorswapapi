@@ -1,0 +1,71 @@
+{
+ "actions": [
+  {
+   "date": "1797871242420955789",
+   "height": "29195274",
+   "in": [
+    {
+     "address": "bc1pwwljmv2sxtus57x0yhm2p4dgkm5rfh8jexfavmfakl594y4ez0aq84ecfm",
+     "coins": [
+      {
+       "amount": "8813440",
+       "asset": "BTC.BTC"
+      }
+     ],
+     "txID": "884F4EE28BA7A58EB4BA4E7BC781D2EBA7BFDA2920084856E1B02C3173D19002"
+    }
+   ],
+   "metadata": {
+    "refund": {
+     "affiliateAddress": "sto",
+     "affiliateFee": "0",
+     "memo": "=:z:t1V3wFfRyDbtK6x1anhPXW1VvZnBpDMy4o8:4300007065/0/272:sto:0",
+     "networkFees": [
+      {
+       "amount": "40883",
+       "asset": "ZEC.ZEC"
+      },
+      {
+       "amount": "1039",
+       "asset": "BTC.BTC"
+      }
+     ],
+     "reason": "swap has been completed",
+     "txType": "swap"
+    }
+   },
+   "out": [
+    {
+     "address": "t1V3wFfRyDbtK6x1anhPXW1VvZnBpDMy4o8",
+     "coins": [
+      {
+       "amount": "3684410258",
+       "asset": "ZEC.ZEC"
+      }
+     ],
+     "height": "29195277",
+     "txID": "9A51C80B880AC96F7C909E892B959C31E0540BC1DB723208B72D74BC47130829"
+    },
+    {
+     "address": "bc1pwwljmv2sxtus57x0yhm2p4dgkm5rfh8jexfavmfakl594y4ez0aq84ecfm",
+     "coins": [
+      {
+       "amount": "8812401",
+       "asset": "BTC.BTC"
+      }
+     ],
+     "height": "29195279",
+     "txID": "3286F227C757F421F78DE984F3C314E3289072EDC8A12C6EF2A5C1857BCFDDEA"
+    }
+   ],
+   "pools": [],
+   "status": "success",
+   "type": "refund"
+  }
+ ],
+ "count": "-1",
+ "meta": {
+  "nextPageToken": "291950659000000047",
+  "prevPageToken": "291952749000000075"
+ }
+}

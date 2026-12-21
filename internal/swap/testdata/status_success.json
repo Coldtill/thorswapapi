@@ -1,0 +1,72 @@
+{
+  "tx": {
+    "id": "E6A181DC251E8867CE299C895270A28B40A0333FE5F26AB45652C0AE0EDF7B7B",
+    "chain": "BTC",
+    "from_address": "bc1qlvgv5rcxkcjq42uw6yxvesaej2m8npupp3yzwq",
+    "to_address": "bc1qtjw6umtrlxeq32cwuv6cw5x68meuaauk0d7328",
+    "coins": [
+      {
+        "asset": "BTC.BTC",
+        "amount": "200100"
+      }
+    ],
+    "gas": [
+      {
+        "asset": "BTC.BTC",
+        "amount": "282"
+      }
+    ],
+    "memo": "=:r:thor1cjfvgdfephz4nk92w6yt8e6meeuvape6ysrj6q:25484946200/1/0:sto/sto:0/0"
+  },
+  "planned_out_txs": [
+    {
+      "chain": "THOR",
+      "to_address": "thor1cjfvgdfephz4nk92w6yt8e6meeuvape6ysrj6q",
+      "coin": {
+        "asset": "THOR.RUNE",
+        "amount": "25587726911"
+      },
+      "refund": false
+    }
+  ],
+  "out_txs": [
+    {
+      "id": "0000000000000000000000000000000000000000000000000000000000000000",
+      "chain": "THOR",
+      "from_address": "thor1g98cy3n9mmjrpn0sxmn63lztelera37n8n67c0",
+      "to_address": "thor1cjfvgdfephz4nk92w6yt8e6meeuvape6ysrj6q",
+      "coins": [
+        {
+          "asset": "THOR.RUNE",
+          "amount": "25587726911"
+        }
+      ],
+      "gas": [
+        {
+          "asset": "THOR.RUNE",
+          "amount": "2000000"
+        }
+      ],
+      "memo": "OUT:E6A181DC251E8867CE299C895270A28B40A0333FE5F26AB45652C0AE0EDF7B7B"
+    }
+  ],
+  "stages": {
+    "inbound_observed": {
+      "final_count": 106,
+      "completed": true
+    },
+    "inbound_confirmation_counted": {
+      "remaining_confirmation_seconds": 0,
+      "completed": true
+    },
+    "inbound_finalised": {
+      "completed": true
+    },
+    "swap_status": {
+      "pending": false
+    },
+    "swap_finalised": {
+      "completed": true
+    }
+  }
+}

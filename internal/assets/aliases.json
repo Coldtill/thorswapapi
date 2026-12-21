@@ -1,0 +1,165 @@
+[
+ {
+  "asset": "AVAX.AVAX",
+  "assetId": "nep141:avax.omdep.near",
+  "decimals": 18,
+  "coingeckoId": "avalanche-2"
+ },
+ {
+  "asset": "AVAX.USDC-0XB97EF9EF8734C71904D8002F8B6BC66DD9C48A6E",
+  "assetId": "nep141:avax-0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e.omdep.near",
+  "decimals": 6,
+  "contractAddress": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+  "coingeckoId": "usd-coin"
+ },
+ {
+  "asset": "AVAX.USDT-0X9702230A8EA53601F5CD2DC00FDBC13D4DF4A8C7",
+  "assetId": "nep141:avax-0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7.omdep.near",
+  "decimals": 6,
+  "contractAddress": "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+  "coingeckoId": "tether"
+ },
+ {
+  "asset": "BASE.ETH",
+  "assetId": "nep141:base.omft.near",
+  "decimals": 18,
+  "coingeckoId": "ethereum"
+ },
+ {
+  "asset": "BASE.USDC-0X833589FCD6EDB6E08F4C7C32D4F71B54BDA02913",
+  "assetId": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+  "decimals": 6,
+  "contractAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "coingeckoId": "usd-coin"
+ },
+ {
+  "asset": "BASE.VVV-0XACFE6019ED1A7DC6F7B508C02D1B04EC88CC21BF",
+  "assetId": "nep141:base-0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf.omft.near",
+  "decimals": 18,
+  "contractAddress": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+  "coingeckoId": "venice-token"
+ },
+ {
+  "asset": "BCH.BCH",
+  "assetId": "nep141:bch.omft.near",
+  "decimals": 8,
+  "coingeckoId": "bitcoin-cash"
+ },
+ {
+  "asset": "BSC.BNB",
+  "assetId": "nep141:bnb.omdep.near",
+  "decimals": 18,
+  "coingeckoId": "binancecoin"
+ },
+ {
+  "asset": "BSC.USDC-0X8AC76A51CC950D9822D68B83FE1AD97B32CD580D",
+  "assetId": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+  "decimals": 18,
+  "contractAddress": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+  "coingeckoId": "usd-coin"
+ },
+ {
+  "asset": "BSC.USDT-0X55D398326F99059FF775485246999027B3197955",
+  "assetId": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+  "decimals": 18,
+  "contractAddress": "0x55d398326f99059ff775485246999027b3197955",
+  "coingeckoId": "tether"
+ },
+ {
+  "asset": "BTC.BTC",
+  "assetId": "nep141:btc.omft.near",
+  "decimals": 8,
+  "coingeckoId": "bitcoin"
+ },
+ {
+  "asset": "DOGE.DOGE",
+  "assetId": "nep141:doge.omft.near",
+  "decimals": 8,
+  "coingeckoId": "dogecoin"
+ },
+ {
+  "asset": "ETH.AAVE-0X7FC66500C84A76AD7E9C93437BFC5AC33E2DDAE9",
+  "assetId": "nep141:eth-0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9.omft.near",
+  "decimals": 18,
+  "contractAddress": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+  "coingeckoId": "aave"
+ },
+ {
+  "asset": "ETH.DAI-0X6B175474E89094C44DA98B954EEDEAC495271D0F",
+  "assetId": "nep141:eth-0x6b175474e89094c44da98b954eedeac495271d0f.omft.near",
+  "decimals": 18,
+  "contractAddress": "0x6b175474e89094c44da98b954eedeac495271d0f",
+  "coingeckoId": "dai"
+ },
+ {
+  "asset": "ETH.ETH",
+  "assetId": "nep141:eth.omft.near",
+  "decimals": 18,
+  "coingeckoId": "ethereum"
+ },
+ {
+  "asset": "ETH.LINK-0X514910771AF9CA656AF840DFF83E8264ECF986CA",
+  "assetId": "nep141:eth-0x514910771af9ca656af840dff83e8264ecf986ca.omft.near",
+  "decimals": 18,
+  "contractAddress": "0x514910771af9ca656af840dff83e8264ecf986ca",
+  "coingeckoId": "chainlink"
+ },
+ {
+  "asset": "ETH.USDC-0XA0B86991C6218B36C1D19D4A2E9EB0CE3606EB48",
+  "assetId": "nep141:eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near",
+  "decimals": 6,
+  "contractAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "coingeckoId": "usd-coin"
+ },
+ {
+  "asset": "ETH.USDT-0XDAC17F958D2EE523A2206206994597C13D831EC7",
+  "assetId": "nep141:eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near",
+  "decimals": 6,
+  "contractAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "coingeckoId": "tether"
+ },
+ {
+  "asset": "ETH.WBTC-0X2260FAC5E5542A773AA44FBCFEDF7C193BC2C599",
+  "assetId": "nep141:eth-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599.omft.near",
+  "decimals": 8,
+  "contractAddress": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+  "coingeckoId": "wrapped-bitcoin"
+ },
+ {
+  "asset": "LTC.LTC",
+  "assetId": "nep141:ltc.omft.near",
+  "decimals": 8,
+  "coingeckoId": "litecoin"
+ },
+ {
+  "asset": "SOL.SOL",
+  "assetId": "nep141:sol.omft.near",
+  "decimals": 9,
+  "coingeckoId": "solana"
+ },
+ {
+  "asset": "TRON.TRX",
+  "assetId": "nep141:tron.omft.near",
+  "decimals": 6,
+  "coingeckoId": "tron"
+ },
+ {
+  "asset": "TRON.USDT-TR7NHQJEKQXGTCI8Q8ZY4PL8OTSZGJLJ6T",
+  "assetId": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+  "decimals": 6,
+  "contractAddress": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+  "coingeckoId": "tether"
+ },
+ {
+  "asset": "XRP.XRP",
+  "assetId": "nep141:xrp.omft.near",
+  "decimals": 6,
+  "coingeckoId": "ripple"
+ },
+ {
+  "asset": "ZEC.ZEC",
+  "assetId": "nep141:zec.omft.near",
+  "decimals": 8,
+  "coingeckoId": "zcash"
+ }
+]

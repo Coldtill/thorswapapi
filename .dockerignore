@@ -1,0 +1,10 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+data
+*.db
+*.db-*
+docs
+README.md

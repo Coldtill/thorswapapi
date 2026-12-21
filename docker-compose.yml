@@ -1,0 +1,14 @@
+services:
+  thorswapapi:
+    build: .
+    image: thorswapapi:latest
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - thorswap-data:/data
+    stop_grace_period: 5m # lets an in-flight quote finish registering
+
+volumes:
+  thorswap-data:

@@ -1,0 +1,103 @@
+{
+  "tx": {
+    "id": "884F4EE28BA7A58EB4BA4E7BC781D2EBA7BFDA2920084856E1B02C3173D19002",
+    "chain": "BTC",
+    "from_address": "bc1pwwljmv2sxtus57x0yhm2p4dgkm5rfh8jexfavmfakl594y4ez0aq84ecfm",
+    "to_address": "bc1q94d269y7agguvnt0vsh58equln7ra3wmdvjmr7",
+    "coins": [
+      {
+        "asset": "BTC.BTC",
+        "amount": "59931555"
+      }
+    ],
+    "gas": [
+      {
+        "asset": "BTC.BTC",
+        "amount": "286"
+      }
+    ],
+    "memo": "=:z:t1V3wFfRyDbtK6x1anhPXW1VvZnBpDMy4o8:4300007065/0/272:sto:0"
+  },
+  "planned_out_txs": [
+    {
+      "chain": "ZEC",
+      "to_address": "t1V3wFfRyDbtK6x1anhPXW1VvZnBpDMy4o8",
+      "coin": {
+        "asset": "ZEC.ZEC",
+        "amount": "3684410258"
+      },
+      "refund": false
+    },
+    {
+      "chain": "BTC",
+      "to_address": "bc1pwwljmv2sxtus57x0yhm2p4dgkm5rfh8jexfavmfakl594y4ez0aq84ecfm",
+      "coin": {
+        "asset": "BTC.BTC",
+        "amount": "8812401"
+      },
+      "refund": true
+    }
+  ],
+  "out_txs": [
+    {
+      "id": "9A51C80B880AC96F7C909E892B959C31E0540BC1DB723208B72D74BC47130829",
+      "chain": "ZEC",
+      "from_address": "t1Z5b4tJNmgxQDCmncBZPLMZvSjoPJurQU2",
+      "to_address": "t1V3wFfRyDbtK6x1anhPXW1VvZnBpDMy4o8",
+      "coins": [
+        {
+          "asset": "ZEC.ZEC",
+          "amount": "3684410258"
+        }
+      ],
+      "gas": [
+        {
+          "asset": "ZEC.ZEC",
+          "amount": "25000"
+        }
+      ],
+      "memo": "OUT:884F4EE28BA7A58EB4BA4E7BC781D2EBA7BFDA2920084856E1B02C3173D19002"
+    },
+    {
+      "id": "3286F227C757F421F78DE984F3C314E3289072EDC8A12C6EF2A5C1857BCFDDEA",
+      "chain": "BTC",
+      "from_address": "bc1q94d269y7agguvnt0vsh58equln7ra3wmdvjmr7",
+      "to_address": "bc1pwwljmv2sxtus57x0yhm2p4dgkm5rfh8jexfavmfakl594y4ez0aq84ecfm",
+      "coins": [
+        {
+          "asset": "BTC.BTC",
+          "amount": "8812401"
+        }
+      ],
+      "gas": [
+        {
+          "asset": "BTC.BTC",
+          "amount": "1000"
+        }
+      ],
+      "memo": "REFUND:884F4EE28BA7A58EB4BA4E7BC781D2EBA7BFDA2920084856E1B02C3173D19002"
+    }
+  ],
+  "stages": {
+    "inbound_observed": {
+      "final_count": 93,
+      "completed": true
+    },
+    "inbound_confirmation_counted": {
+      "remaining_confirmation_seconds": 0,
+      "completed": true
+    },
+    "inbound_finalised": {
+      "completed": true
+    },
+    "swap_status": {
+      "pending": false
+    },
+    "swap_finalised": {
+      "completed": true
+    },
+    "outbound_signed": {
+      "completed": true
+    }
+  }
+}

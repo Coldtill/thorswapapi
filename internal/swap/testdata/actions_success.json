@@ -1,0 +1,58 @@
+{
+	"actions": [
+		{
+			"date": "1762826018898082886",
+			"height": "23627481",
+			"in": [
+				{
+					"address": "bc1qlvgv5rcxkcjq42uw6yxvesaej2m8npupp3yzwq",
+					"coins": [
+						{
+							"amount": "200100",
+							"asset": "BTC.BTC"
+						}
+					],
+					"txID": "E6A181DC251E8867CE299C895270A28B40A0333FE5F26AB45652C0AE0EDF7B7B"
+				}
+			],
+			"metadata": {
+				"swap": {
+					"affiliateAddress": "sto/sto",
+					"affiliateFee": "0",
+					"inPriceUSD": "106335.12046275726",
+					"isStreamingSwap": false,
+					"liquidityFee": "38439249",
+					"memo": "=:r:thor1cjfvgdfephz4nk92w6yt8e6meeuvape6ysrj6q:25484946200/1/0:sto/sto:0/0",
+					"networkFees": [],
+					"outPriceUSD": "0.8304223626283713",
+					"swapSlip": "15",
+					"swapTarget": "25484946200",
+					"txType": "swap"
+				}
+			},
+			"out": [
+				{
+					"address": "thor1cjfvgdfephz4nk92w6yt8e6meeuvape6ysrj6q",
+					"coins": [
+						{
+							"amount": "25587726911",
+							"asset": "THOR.RUNE"
+						}
+					],
+					"height": "23627481",
+					"txID": ""
+				}
+			],
+			"pools": [
+				"BTC.BTC"
+			],
+			"status": "success",
+			"type": "swap"
+		}
+	],
+	"count": "1",
+	"meta": {
+		"nextPageToken": "236274819000000024",
+		"prevPageToken": "236274819000000024"
+	}
+}
