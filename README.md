@@ -1,6 +1,6 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# thorswapAPI
+# ThorSwap API
 
 An open-source, self-hosted alternative to NEAR Intents'
 [1Click](https://docs.near-intents.org/near-intents/integration/distribution-channels/1click-api)
@@ -34,7 +34,7 @@ registrations.
 
 ## How it compares with 1Click
 
-| | 1Click (NEAR Intents) | thorswapAPI |
+| | 1Click (NEAR Intents) | ThorSwap API |
 | --- | --- | --- |
 | Who runs it | Hosted service, partner API keys | You do: one container |
 | Settlement | NEAR Intents solvers | THORChain liquidity pools, native assets |
@@ -58,7 +58,7 @@ five-digit reference, and a plain transfer whose **amount ends in those five dig
 to it.
 
 ```
-client                    thorswapAPI                       THORChain
+client                    ThorSwap API                      THORChain
   |  POST /v0/quote            |                                |
   |--------------------------->|  price the swap                |
   |                            |------------------------------->|

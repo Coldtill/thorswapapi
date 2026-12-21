@@ -23,7 +23,7 @@ import (
 
 var version = "dev"
 
-const usage = `thorswapapi - 1Click-compatible swap API on THORChain
+const usage = `ThorSwap API - 1Click-compatible swap API on THORChain
 
 Usage:
   thorswapapi [serve]   run the API server (configured through environment variables)
